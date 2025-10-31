@@ -1,0 +1,1 @@
+{"algo": "sklearn.linear_model.LinearRegression", "features": ["x1", "x2"], "version": "0.1.0"}
